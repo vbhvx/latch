@@ -1,0 +1,172 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+
+# Local AI-tooling assets
+.agents/
+.taste-skill/
+skills-lock.json
+.vercel
+.env*
+
+# Design asset kit: only the files the pages load are tracked; the rest stays local.
+/public/assets/**
+!/public/assets/**/
+!/public/assets/backgrounds/backgrounds.css
+!/public/assets/backgrounds/backgrounds.js
+!/public/assets/diagrams/diagram.css
+!/public/assets/diagrams/diagram.js
+!/public/assets/diagrams/mount.js
+!/public/assets/effects/fx.js
+!/public/assets/effects/gradient-mesh/effect.js
+!/public/assets/effects/grain-gradient/effect.js
+!/public/assets/icons/docker.svg
+!/public/assets/icons/fastify.svg
+!/public/assets/icons/git.svg
+!/public/assets/icons/icon.css
+!/public/assets/icons/icons-credits.json
+!/public/assets/icons/nodejs.svg
+!/public/assets/icons/postgres.svg
+!/public/assets/icons/prometheus.svg
+!/public/assets/icons/ts.svg
+!/public/assets/icons/typescript.svg
+!/public/assets/icons/ui-shield-check.svg
+!/public/assets/layout/layout.css
+!/public/assets/layout/layout.js
+!/public/assets/moments/letters-assemble/moment.css
+!/public/assets/moments/letters-assemble/moment.js
+!/public/assets/moments/lib.js
+!/public/assets/moments/moments.js
+!/public/assets/moments/word-highlight/moment.css
+!/public/assets/moments/word-highlight/moment.js
+!/public/assets/motion/motion.css
+!/public/assets/motion/motion.js
+!/public/assets/pages.css
+!/public/assets/system.css
+!/public/assets/system.js
+!/public/assets/ui/base.css
+!/public/assets/ui/cards.css
+!/public/assets/ui/checklist/fragment.css
+!/public/assets/ui/checklist/fragment.js
+!/public/assets/ui/code/fragment.css
+!/public/assets/ui/code/fragment.js
+!/public/assets/ui/diff-review/fragment.css
+!/public/assets/ui/diff-review/fragment.js
+!/public/assets/ui/notify/fragment.css
+!/public/assets/ui/notify/fragment.js
+!/public/assets/ui/pipeline-board/fragment.css
+!/public/assets/ui/pipeline-board/fragment.js
+!/public/assets/ui/terminal-run/fragment.css
+!/public/assets/ui/terminal-run/fragment.js
+!/public/assets/ui/toggles/fragment.css
+!/public/assets/ui/toggles/fragment.js
+!/public/assets/ui/ui.js
+!/public/assets/ui/window/fragment.css
+!/public/assets/ui/window/fragment.js
+
+# Additional ignore rules (env, media, OS, caches, build)
+# Operating System
+.AppleDouble
+.LSOverride
+Desktop.ini
+
+# Environment & secrets
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Images & media
+imgs/
+images/
+img/
+shots/
+screenshots/
+media/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+*.ico
+*.bmp
+*.tiff
+*.avif
+*.mp4
+*.mov
+*.avi
+*.webm
+*.mp3
+*.wav
+
+# Dependencies
+.pnp
+.pnp.*
+
+# Build & runtime outputs
+.next/
+out/
+build/
+.turbo/
+.vercel/
+.cache/
+.vitest/
+*.tsbuildinfo
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local databases, caches, tool workspaces & logs
+.pgdata/
+.clerk/
+.tmp/
+tmp/
+*.db
+*.sqlite
+*.sqlite3
+pnpm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local AI agent tooling
+.claude/
+.cursor/
+.devin/
