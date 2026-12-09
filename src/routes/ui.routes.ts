@@ -111,6 +111,14 @@ export async function uiRoutes(app: FastifyInstance): Promise<void> {
   app.get("/landing", serveLanding);
   app.get("/landing/index.html", serveLanding);
 
+  // The standard public pages and the account settings page are static siblings of the landing.
+  // The guide lives at /guide because /docs is the Swagger UI.
+  for (const page of ["explore", "pricing", "guide", "about", "contact", "settings"]) {
+    app.get(`/${page}`, async (request: FastifyRequest, reply: FastifyReply) => {
+      return serveSafeFile(publicRealDir, `landing/${page}.html`, reply, request);
+    });
+  }
+
   app.get("/share.jpg", async (request: FastifyRequest, reply: FastifyReply) => {
     return serveSafeFile(publicRealDir, "share.jpg", reply, request);
   });
